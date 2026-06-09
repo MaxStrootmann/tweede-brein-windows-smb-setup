@@ -4,14 +4,21 @@ Public setup guide for mounting a Tweede Brein user worktree on Windows through 
 
 ## Security note
 
-This repository is public. Do not add passwords, spreadsheet links with credentials, recovery codes, tokens, or private invite links here.
+This repository is public. Do not add passwords, recovery codes, tokens, or public credential exports here.
 
-Credentials live in the approved private password manager:
+Credential sources:
 
-- Vault: https://vault.manndigital.nl
-- Max share item: `Samba brein-max foxtrot`
-- Username for Max share: `mann`
-- Server/share: `\\100.99.128.30\brein-max`
+- Org-only Google Sheet: https://docs.google.com/spreadsheets/d/1gBuq7Bja3RwJZyynvPZda2UW_sASagDru59F2l2qTB4/edit
+- Sheet access policy: `bouwbureaunederland.nl` reader access, no public link sharing
+- Sheet tabs:
+  - `Brein SMB Logins`: SMB passwords and sync/MCP bearer tokens
+  - `Brein Onboarding`: share paths, Windows/Obsidian steps, user status
+  - `Brein Sync & MCP`: endpoints, MCP tools, auth model, conflict behavior
+  - `Admin Runbook`: server paths, admin commands, policy rules
+- Vault fallback: https://vault.manndigital.nl
+- Max Vault item: `Samba brein-max foxtrot`
+
+Never paste values from the sheet or Vaultwarden into tickets, chat, screenshots, commits, or public docs.
 
 ## Server facts
 
